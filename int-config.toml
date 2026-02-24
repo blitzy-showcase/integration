@@ -110,3 +110,8 @@ lockfiles = ["./integration/data/lockfile/packages.lock.json"]
 type = "pseudo"
 lockfiles = ["./integration/data/lockfile/packages.config"]
 
+[servers.cidr-test]
+type = "pseudo"
+host = "192.168.1.0/30"
+ignoreIPAddresses = ["192.168.1.0"]
+
